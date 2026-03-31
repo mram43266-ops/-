@@ -1,0 +1,9 @@
+{
+  "name": "رابط الصورة - دمج واختصار الروابط",
+  "description": "تطبيق لدمج الروابط مع الصور واختصارها مع ميزة المعاينة عند المشاركة.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
